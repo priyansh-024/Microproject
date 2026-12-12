@@ -1,0 +1,226 @@
+/* External stylesheet */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #26342a;
+    background-color: #f3f5ef;
+    line-height: 1.6;
+}
+header {
+    background-color: #28633b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+header p {
+    margin: 0;
+    font-size: 16px;
+}
+nav {
+    background-color: #204b30;
+    text-align: center;
+    padding: 5px;
+}
+nav a {
+    display: inline-block;
+    padding: 9px 15px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+nav a:hover, nav a.active {
+    background-color: #487b50;
+}
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 22px auto;
+    padding: 24px 30px;
+    min-height: 65vh;
+    background-color: white;
+    border: 1px solid #d4ddd1;
+}
+h1 {
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+h2 {
+    color: #28633b;
+    font-size: 23px;
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+p {
+    margin-top: 0;
+}
+a {
+    color: #245d35;
+}
+.banner {
+    background-color: #e1edda;
+    background-image: linear-gradient(to right, #d6e8d1, #edf4e6);
+    text-align: center;
+    padding: 28px 15px;
+    animation: welcome 0.6s ease;
+}
+.home-image {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 12px;
+}
+.button, button, input[type=submit], input[type=reset] {
+    display: inline-block;
+    padding: 9px 17px;
+    background-color: #28633b;
+    color: white;
+    border: 1px solid #28633b;
+    border-radius: 3px;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 5px 4px 5px 0;
+    transition: background-color 0.2s;
+}
+.button:hover, button:hover, input[type=submit]:hover, input[type=reset]:hover {
+    background-color: #19482a;
+}
+input[type=reset] {
+    background-color: #657367;
+    border-color: #657367;
+}
+.source {
+    overflow: hidden;
+    border-bottom: 1px solid #d4ddd1;
+    padding: 16px 0;
+}
+.source img {
+    width: 34%;
+    float: left;
+    margin-right: 20px;
+    height: auto;
+}
+.source h2 {
+    margin-top: 0;
+}
+.gallery {
+    text-align: center;
+}
+figure {
+    display: inline-block;
+    width: 30%;
+    margin: 1%;
+    border: 1px solid #c9d5c8;
+    vertical-align: top;
+    background-color: #f1f6ee;
+    transition: transform 0.3s;
+}
+figure:hover {
+    transform: scale(1.03) rotate(1deg);
+}
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+figcaption {
+    padding: 10px;
+    font-weight: bold;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 12px 0 20px;
+}
+th, td {
+    border: 1px solid #b9c8b9;
+    text-align: left;
+    padding: 10px;
+}
+th {
+    background-color: #dcebd7;
+}
+form {
+    max-width: 560px;
+    margin: 12px auto;
+    padding: 20px;
+    background-color: #f0f5ed;
+    border: 1px solid #c9d5c8;
+}
+label, .field-title {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+input[type=text], input[type=email], input[type=number], input[type=file], select, textarea {
+    width: 100%;
+    padding: 8px;
+    font: 15px Arial, sans-serif;
+    border: 1px solid #aab8aa;
+    border-radius: 2px;
+    background-color: white;
+}
+.choice {
+    display: inline-block;
+    font-weight: normal;
+    margin: 0 10px 5px 0;
+}
+.consent {
+    display: block;
+    margin: 15px 0;
+}
+.result {
+    background-color: white;
+    border: 1px solid #c9d5c8;
+    padding: 10px;
+    margin: 10px 0 0;
+}
+video, audio {
+    display: block;
+    max-width: 100%;
+    margin-bottom: 16px;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #28633b;
+    color: white;
+    font-size: 14px;
+}
+footer p {
+    margin: 0;
+}
+.site-page[hidden] {
+    display: none;
+}
+@keyframes welcome {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+@media screen and (max-width: 768px) {
+    figure { width: 46%; }
+    main { padding: 20px; }
+    nav a { padding: 8px 10px; }
+}
+@media screen and (max-width: 480px) {
+    main { width: 94%; padding: 15px; }
+    h1 { font-size: 26px; }
+    .home-image { height: auto; }
+    figure { width: 95%; }
+    .source img { width: 100%; float: none; margin: 0 0 10px; }
+    form { padding: 12px; }
+    nav a { font-size: 14px; padding: 7px 9px; }
+    th, td { padding: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    * { animation: none; transition: none; }
+}
